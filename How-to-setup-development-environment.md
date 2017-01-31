@@ -1,7 +1,7 @@
 Firstly, clone `v2` branch, there will be 2 essential packages: `gluestick` and `gluestick-cli`.
 You can either install `gluestick-cli` as global module by running:
 ```
-npm install <path-to-gluestick-cli>
+npm install <path-to-gluestick-cli> -g
 ```
 or create simlink to `gluestick-cli/index.js` file:
 ```
